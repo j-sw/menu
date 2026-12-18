@@ -8,6 +8,22 @@ table {
   margin-right: auto;
 }
 
+@media only screen and (max-width: 640px){
+  h1 {
+    font-size: xx-large !important;
+  }
+  h2 {
+    font-size: x-large !important;
+  }
+  p {
+    font-size: large !important;
+  }
+}
+
+p {
+  font-size: medium;
+}
+
 h1 {
   color: #222222;
   font-size: x-large;
