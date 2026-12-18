@@ -10,13 +10,13 @@ table {
 
 @media only screen and (max-width: 640px){
   h1 {
-    font-size: xx-large !important;
+    font-size: xxx-large !important;
   }
   h2 {
-    font-size: x-large !important;
+    font-size: xx-large !important;
   }
   p {
-    font-size: large !important;
+    font-size: x-large !important;
   }
 }
 
