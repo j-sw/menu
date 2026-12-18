@@ -8,18 +8,6 @@ table {
   margin-right: auto;
 }
 
-@media only screen and (max-width: 640px){
-  h1 {
-    font-size: xxx-large !important;
-  }
-  h2 {
-    font-size: xx-large !important;
-  }
-  p {
-    font-size: x-large !important;
-  }
-}
-
 p {
   font-size: medium;
 }
